@@ -1,0 +1,29 @@
+# ── Web Framework ─────────────────────────────────────────────────
+fastapi==0.110.0
+pydantic==2.6.4
+uvicorn[standard]==0.30.6
+python-multipart==0.0.9
+
+# ── Config & Validation ───────────────────────────────────────────
+
+
+
+# ── Backblaze B2 Storage ──────────────────────────────────────────
+b2sdk==2.5.0
+
+# ── PDF Parsing ───────────────────────────────────────────────────
+ PyMuPDF==1.24.10
+pyyaml==6.0.2
+
+# ── Embeddings & Vector DB ────────────────────────────────────────
+chromadb==0.5.20
+sentence-transformers==3.1.1
+
+# ── HTTP Client (Grok API calls) ──────────────────────────────────
+httpx==0.27.2
+
+# ── Utilities ─────────────────────────────────────────────────────
+aiofiles==24.1.0
+tenacity==9.0.0
+structlog==24.4.0
+python-jose[cryptography]==3.3.0

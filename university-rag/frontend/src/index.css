@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { box-sizing: border-box; }
+
+  body {
+    background-color: #0f1117;
+    color: #f1f5f9;
+    font-family: "Inter", system-ui, sans-serif;
+    min-height: 100dvh;
+    margin: 0;
+  }
+
+  ::-webkit-scrollbar { width: 6px; height: 6px; }
+  ::-webkit-scrollbar-track { background: #0f1117; }
+  ::-webkit-scrollbar-thumb { background: #2a3347; border-radius: 3px; }
+  ::-webkit-scrollbar-thumb:hover { background: #3561ff; }
+}
+
+@layer components {
+  .glass {
+    background: rgba(22, 27, 39, 0.8);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(30, 37, 53, 0.8);
+  }
+
+  .input-style {
+    @apply w-full bg-surface border border-surface-border text-white text-sm rounded-lg px-3 py-2 outline-none
+      focus:border-brand-600 transition-colors placeholder-slate-600 disabled:opacity-50;
+      
+ 
+
+  }
+
+  .label-style {
+    @apply block text-xs font-medium text-slate-400 mb-1.5 uppercase tracking-wide;
+  }
+}
+
+@layer utilities {
+  .glow-brand { box-shadow: 0 0 20px rgba(53, 97, 255, 0.25); }
+
+  .text-gradient {
+    background: linear-gradient(135deg, #6088ff 0%, #3561ff 50%, #c2d2ff 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .dots-bg {
+    background-image: radial-gradient(circle, rgba(53, 97, 255, 0.08) 1px, transparent 1px);
+    background-size: 28px 28px;
+  }
+}
+
+/* Markdown prose */
+.prose-dark { color: #e2e8f0; line-height: 1.7; }
+.prose-dark h1, .prose-dark h2, .prose-dark h3 { color: #fff; font-weight: 600; margin: 1rem 0 0.5rem; }
+.prose-dark h1 { font-size: 1.25rem; }
+.prose-dark h2 { font-size: 1.1rem; }
+.prose-dark h3 { font-size: 1rem; }
+.prose-dark p { margin-bottom: 0.75rem; }
+.prose-dark ul { list-style: disc; padding-left: 1.25rem; margin-bottom: 0.75rem; }
+.prose-dark ol { list-style: decimal; padding-left: 1.25rem; margin-bottom: 0.75rem; }
+.prose-dark code { background: #2a3347; color: #93afff; padding: 0.15rem 0.4rem; border-radius: 4px; font-size: 0.85em; font-family: "JetBrains Mono", monospace; }
+.prose-dark pre { background: #161b27; border: 1px solid #1e2535; border-radius: 8px; padding: 1rem; margin: 0.75rem 0; overflow-x: auto; }
+.prose-dark pre code { background: transparent; color: #e2e8f0; padding: 0; }
+.prose-dark blockquote { border-left: 4px solid #3561ff; padding-left: 1rem; color: #94a3b8; font-style: italic; margin: 0.75rem 0; }
+.prose-dark a { color: #6088ff; text-decoration: underline; }
+.prose-dark table { width: 100%; border-collapse: collapse; font-size: 0.875rem; margin: 0.75rem 0; }
+.prose-dark th { background: #2a3347; color: #cbd5e1; padding: 0.5rem 0.75rem; text-align: left; border: 1px solid #1e2535; }
+.prose-dark td { padding: 0.5rem 0.75rem; border: 1px solid #1e2535; color: #cbd5e1; }
+
